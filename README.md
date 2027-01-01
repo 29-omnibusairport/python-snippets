@@ -16,3 +16,11 @@ Small reusable Python snippets and helpers
 - Python packaging
 
 *Logged on 2026-12-28 (round 3).*
+
+## Topics I enjoy
+
+- Python and automation
+- Backend APIs
+- Clean and readable code
+
+*Logged on 2027-01-01 (round 6).*
