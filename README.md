@@ -24,3 +24,11 @@ Small reusable Python snippets and helpers
 - Clean and readable code
 
 *Logged on 2027-01-01 (round 6).*
+
+## This week's focus
+
+- Write small well-structured scripts
+- Improve README documentation
+- Read a new open-source project
+
+*Logged on 2027-01-02 (round 7).*
